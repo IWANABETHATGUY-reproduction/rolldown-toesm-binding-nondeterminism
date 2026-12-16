@@ -1,0 +1,12 @@
+{
+  "name": "rolldown-toesm-binding-nondeterminism",
+  "private": true,
+  "type": "module",
+  "description": "Rolldown: the __toESM interop mode of a module depends on which import resolves it first",
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "devDependencies": {
+    "rolldown": "1.5.0"
+  }
+}
